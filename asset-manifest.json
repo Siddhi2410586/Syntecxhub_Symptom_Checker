@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Syntecxhub_Symptom_Checker/static/css/main.c1b5397c.css",
+    "main.js": "/Syntecxhub_Symptom_Checker/static/js/main.5def65e1.js",
+    "static/js/453.ee8e5b64.chunk.js": "/Syntecxhub_Symptom_Checker/static/js/453.ee8e5b64.chunk.js",
+    "index.html": "/Syntecxhub_Symptom_Checker/index.html",
+    "main.c1b5397c.css.map": "/Syntecxhub_Symptom_Checker/static/css/main.c1b5397c.css.map",
+    "main.5def65e1.js.map": "/Syntecxhub_Symptom_Checker/static/js/main.5def65e1.js.map",
+    "453.ee8e5b64.chunk.js.map": "/Syntecxhub_Symptom_Checker/static/js/453.ee8e5b64.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c1b5397c.css",
+    "static/js/main.5def65e1.js"
+  ]
+}
